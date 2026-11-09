@@ -8,7 +8,7 @@ Three years at UniSuper, working in an APRA-regulated environment across accumul
 
 - **[investment-reporting-toolkit](https://github.com/cohen-pikari/investment-reporting-toolkit)**: Python/pandas/SQL portfolio-to-custodian reconciliation on synthetic multi-asset data: holdings matching, tolerance rules, exception classification and Excel reporting.
 - **[price-discovery-lab](https://github.com/cohen-pikari/price-discovery-lab)**: Case studies on how illiquid, hard-to-price assets (private equity, private credit, unlisted real assets, carbon markets, prediction markets) get valued, using publicly available sources.
-- **[investment-research-vault](https://github.com/cohen-pikari/investment-research-vault)**: Monthly investment theses on listed equities and ETFs, applying fundamental analysis and structured reasoning.
+- **[investment-research-vault](https://github.com/cohen-pikari/investment-research-vault)**: Investment theses on listed equities and ETFs, reviewed monthly, applying fundamental analysis and structured reasoning.
 
 ## Notes
 
