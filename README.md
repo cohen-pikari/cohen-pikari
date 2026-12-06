@@ -1,8 +1,8 @@
 # Cohen Pikari
 
-Superannuation operations | Reconciliations & investment data | Melbourne, AU
+Investment data | Reconciliations & reporting | Melbourne, AU
 
-Three years at UniSuper, working in an APRA-regulated environment across accumulation, pension and defined benefit structures. Building toward investment operations: CFA Level I candidate (2027), FMVA, Bloomberg Market Concepts.
+Investment Data Analyst, Managed Services at Invartis, working in investment data management. Previously three and a half years at UniSuper in an APRA-regulated environment across accumulation, pension and defined benefit structures. CFA Level I candidate (2027), FMVA, Bloomberg Market Concepts.
 
 ## Projects
 
@@ -12,6 +12,6 @@ Three years at UniSuper, working in an APRA-regulated environment across accumul
 
 ## Notes
 
-Personal projects. They use synthetic or publicly available data only, contain no employer or member information, and aren't affiliated with UniSuper. Parts were built with AI assistance (Claude); I set the design, review the output and run the work.
+Personal projects. They use synthetic or publicly available data only, contain no employer, client or member information, and aren't affiliated with any current or former employer or client. Parts were built with AI assistance (Claude); I set the design, review the output and run the work.
 
 [LinkedIn](https://www.linkedin.com/in/cohen-pikari-/)
